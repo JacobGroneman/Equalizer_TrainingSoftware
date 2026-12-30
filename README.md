@@ -16,7 +16,7 @@ Use the equalizer with the built-in music player on sound files to enhance your 
 
 ### Installation
 #### Windows x64
-Locate & download the Windows x64 Edition .zip under "Releases" on Github.com. Unzip it & put the folder where you feel comfortable; press the application's .exe; enjoy the trainer.
+Locate & download the [Equalizer_Trainer_Windows64.zip](https://github.com/JacobGroneman/Equalizer_TrainingSoftware/releases/download/v1.0/Equalizer_Trainer_Windows64.zip) under "Releases" on Github.com. Unzip it & put the folder where you feel comfortable; press the application's .exe; enjoy the trainer.
 
 ### Development Note
 4 developers programmed this application in 3 weeks. I \(Jacob Groneman\) developed the Game mode's backend state functionality & audio playback, alongside the Tutorial mode's frontend UI interactivity logic & backend audio playback.
